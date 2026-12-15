@@ -71,6 +71,20 @@ h2 { color: #bd00ff; margin: 40px 0 20px; text-transform: uppercase; letter-spac
 .card.partner:hover { box-shadow: 0 0 15px rgba(255, 215, 0, 0.3); transform: translateY(-3px); }
 .status.support { color: #FFD700; }
 
+.allies-subtitle {
+    color: #FFD700;
+    font-size: 0.9rem;
+    margin-top: -12px;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}
+
+.allies-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 /* НАУЧНЫЙ БЛОК - ACADEMIC (Сапфировый/Синий) */
 .science-section { margin-top: 40px; }
 .card.academic { border-color: #4facfe; text-align: left; }
